@@ -1,0 +1,15 @@
+Curriculum overlay. Copy into your repo root, overwriting (merges with existing folders):
+  apps\api\*     content\*
+Then:
+  cd apps\api
+  .venv\Scripts\activate
+  pip install -r requirements.txt
+  alembic upgrade head
+  python -m app.curriculum.seed        (safe to run again after editing content)
+  pytest
+  uvicorn app.main:app --reload
+Try in the browser (http://localhost:8000/docs):
+  GET  /api/v1/courses
+  GET  /api/v1/lessons/der-die-das-articles
+  POST /api/v1/lessons/der-die-das-articles/check   {"exercise_id":"a1","response":"der"}
+  GET  /api/v1/vocabulary?category=Food

@@ -1,0 +1,50 @@
+slug: numbers-one-to-ten
+title: Numbers one to ten
+level: basics
+module: Numbers
+position: 3
+minutes: 8
+reviewed: false
+objectives:
+  - Say and recognise the numbers 1 to 10
+  - Notice that fünf contains an umlaut
+intro:
+  en: "Numbers appear everywhere: addresses, phone numbers, prices and appointments. Start with one to ten."
+  ur: "نمبر ہر جگہ آتے ہیں: پتے، فون نمبر، قیمتیں اور اپائنٹمنٹ۔ ایک سے دس تک شروع کریں۔"
+sections:
+  - heading: The numbers
+    en: "1 eins, 2 zwei, 3 drei, 4 vier, 5 fünf, 6 sechs, 7 sieben, 8 acht, 9 neun, 10 zehn. When counting you say eins; before a noun it becomes ein or eine (ein Buch, eine Tür)."
+    ur: "1 eins، 2 zwei، 3 drei، 4 vier، 5 fünf، 6 sechs، 7 sieben، 8 acht، 9 neun، 10 zehn۔ گنتی میں eins کہتے ہیں، مگر اسم سے پہلے ein یا eine بن جاتا ہے (ein Buch، eine Tür)۔"
+    examples:
+      - {de: "fünf", en: "five", ur: "پانچ"}
+      - {de: "sieben", en: "seven", ur: "سات"}
+      - {de: "zehn", en: "ten", ur: "دس"}
+exercises:
+  - id: n1
+    type: multiple_choice
+    tag: numbers
+    prompt: "Which number is 'fünf'?"
+    options: ["4", "5", "6"]
+    answer: "5"
+    explanation: {en: "fünf is five. Do not mix it up with vier (4) or sechs (6)."}
+  - id: n2
+    type: fill_blank
+    tag: numbers
+    prompt: "drei + vier = ___"
+    answers: [sieben]
+    explanation: {en: "3 + 4 = 7, which is sieben."}
+  - id: n3
+    type: fill_blank
+    tag: numbers
+    prompt: "zwei, vier, ___, acht"
+    answers: [sechs]
+    explanation: {en: "The pattern counts up by two: 2, 4, 6, 8, so the missing word is sechs."}
+  - id: n4
+    type: matching
+    tag: numbers
+    prompt: Match the German number to the digit.
+    pairs: [[eins, "1"], [sieben, "7"], [acht, "8"], [zehn, "10"]]
+    explanation: {en: "eins = 1, sieben = 7, acht = 8, zehn = 10."}
+summary:
+  en: You can count from one to ten in German.
+  ur: آپ جرمن میں ایک سے دس تک گنتی کر سکتے ہیں۔

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DeutschPath — Your personalized path to German</title>
+<meta name="description" content="Learn German with clear Urdu and English explanations, structured practice, and a roadmap built around your goals.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap">
+<style>
+:root{--ink:#111827;--green:#166534;--fresh:#22C55E;--bg:#FAF9F6;--surface:#F3F4F6;--card:#fff;--muted:#5b6472;--line:#E5E7EB;--accent-text:#166534;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--ink:#F3F4F6;--bg:#0d1117;--surface:#161b22;--card:#111827;--muted:#9aa4b2;--line:#263040;--accent-text:#4ade80;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-behavior:smooth;height:100%;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px))}
+body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+.ur{font-family:"Noto Nastaliq Urdu",serif;direction:rtl;line-height:2}
+a{color:inherit}.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.s{border-color:var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.nav{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;letter-spacing:-.02em}
+.mark{width:28px;height:28px;border-radius:8px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:15px;font-weight:800}
+.links{display:flex;gap:22px;margin-left:auto;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 18px;border-radius:10px;font:600 14px inherit;font-family:inherit;cursor:pointer;text-decoration:none;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}.btn.p{background:var(--green);border-color:var(--green);color:#fff}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none}
+.btn:focus-visible,a:focus-visible,.card:focus-visible{outline:2px solid var(--fresh);outline-offset:2px}
+.ico{padding:8px 10px}
+@media(max-width:760px){.links{display:none}.nav .btn.hide{display:none}.nav{gap:10px}.nav .ico{margin-left:auto}}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:36px}}
+.lab{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-text)}
+h1{font-size:clamp(2.4rem,6vw,4.1rem);line-height:1.05;letter-spacing:-.035em;margin:12px 0 18px;font-weight:800}
+h2{font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;letter-spacing:-.025em;margin:8px 0 14px}
+.lead{font-size:1.1rem;color:var(--muted);max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 14px}.note{font-size:13px;color:var(--muted)}
+.dash{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:0 20px 50px -30px rgba(0,0,0,.35)}
+.dh{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:12px}
+.tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--surface);color:var(--muted)}
+.tag.g{background:color-mix(in srgb,var(--fresh) 18%,transparent);color:var(--accent-text)}
+.road{display:flex;gap:6px;margin-bottom:16px}
+.road button{flex:1;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 0;font:700 13px inherit;font-family:inherit;cursor:pointer}
+.road button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.fc{perspective:900px;cursor:pointer;border:0;background:none;width:100%;padding:0;font:inherit;color:inherit;text-align:center}
+.fi{position:relative;height:160px;transition:transform .45s;transform-style:preserve-3d}
+.fc[aria-pressed=true] .fi{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;border:1px solid var(--line);background:var(--surface);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:12px}
+.face.b{transform:rotateY(180deg)}
+.de{font-size:1.9rem;font-weight:800;letter-spacing:-.02em}
+.conf{display:flex;gap:8px;margin-top:12px}.conf .btn{flex:1;padding:9px 6px;font-size:13px}
+.bar{height:8px;background:var(--surface);border-radius:9px;overflow:hidden;margin-top:14px}
+.bar i{display:block;height:100%;width:0;background:var(--fresh);transition:width .5s}
+.sec{padding:72px 0;border-top:1px solid var(--line)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:15px}
+.step{counter-increment:s}.step::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;margin-bottom:12px}
+.steps{counter-reset:s}
+.lv{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:28px}
+.lv .card b{font-size:1.4rem}
+details{border-bottom:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}details p{color:var(--muted);margin:10px 0 0}
+.price{grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.price .big{font-size:1.8rem;font-weight:800;margin:6px 0}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}.frow:first-of-type{border-top:0}.frow:nth-of-type(even) .fv{order:-1}@media(max-width:800px){.frow{grid-template-columns:1fr;gap:20px}.frow:nth-of-type(even) .fv{order:0}}
+.frow h3{font-size:1.35rem;margin:6px 0 8px;letter-spacing:-.02em}.frow p{color:var(--muted);margin:0 0 10px}
+ul.ck{list-style:none;padding:0;margin:10px 0 0;display:grid;gap:8px}ul.ck li{position:relative;padding-left:26px;font-size:15px}ul.ck li::before{content:"✓";position:absolute;left:0;color:var(--accent-text);font-weight:800}ul.ck li.no{color:var(--muted)}ul.ck li.no::before{content:"–";color:var(--muted)}
+.fv{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;min-height:180px;display:flex;flex-direction:column;justify-content:center;gap:8px}.ex{font-size:1.25rem;font-weight:700}.hl{background:color-mix(in srgb,var(--fresh) 25%,transparent);border-radius:4px;padding:0 4px}
+.plans{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));margin-top:28px;align-items:stretch}.plan{display:flex;flex-direction:column}.plan.pop{border:2px solid var(--green)}.plan .big{font-size:2rem;font-weight:800;margin:4px 0 2px;letter-spacing:-.02em}.plan .for{color:var(--muted);font-size:14px;margin:0 0 14px}.plan h4{margin:16px 0 0;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}.plan .btn{margin-top:auto}.plan ul.ck{margin-bottom:18px}
+.tw{overflow-x:auto;margin-top:32px;border:1px solid var(--line);border-radius:14px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;background:var(--card)}th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}tr:last-child td{border-bottom:0}td:not(:first-child),th:not(:first-child){text-align:center}
+.sub{margin-top:24px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}.sub h3{margin:0 0 8px}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--muted);font-size:14px}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hd"><div class="w nav">
+<a class="logo" href="#top"><span class="mark">D</span>DeutschPath</a>
+<nav class="links" aria-label="Main"><a href="#how">How it works</a><a href="#paths">Learning paths</a><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></nav>
+<button class="btn ico" id="th" aria-label="Toggle theme">◐</button>
+<button class="btn hide" disabled title="Accounts arrive in Phase 4 of the build">Log in</button>
+<a class="btn p" href="#hero-demo">Start learning</a>
+</div></header>
+<main id="top">
+<section class="w hero">
+<div>
+<span class="lab">German for Pakistani learners</span>
+<h1>Your personalized path to German.</h1>
+<p class="lead">Learn German from the ground up with clear Urdu and English explanations, structured practice, and a learning roadmap built around your goals.</p>
+<div class="cta"><a class="btn p" href="#hero-demo">Start learning for free</a><a class="btn" href="#paths">Explore the learning path</a></div>
+<p class="note">Beginner-friendly • Learn at your pace • Built around your goals</p>
+</div>
+<div class="dash" id="hero-demo" aria-label="Interactive product preview">
+<div class="dh"><span>Interactive preview</span><span class="tag">Demo content, unreviewed</span></div>
+<div class="road" role="group" aria-label="Roadmap level"><button aria-pressed="false">Basics</button><button aria-pressed="true">A1</button><button aria-pressed="false">A2</button><button aria-pressed="false">B1</button><button aria-pressed="false">B2</button></div>
+<div id="rinfo" class="note" style="margin-bottom:12px"></div>
+<button class="fc" id="fc" aria-pressed="false" aria-label="Flip flashcard"><div class="fi">
+<div class="face"><span class="note">Tap to reveal · Noun</span><span class="de" id="de">der Tisch</span><span class="note">Plural: die Tische</span></div>
+<div class="face b"><b>table</b><span class="ur" id="ur">میز</span><span class="note">Der Tisch ist groß.</span></div></div></button>
+<div class="conf"><button class="btn" data-c="0">Again</button><button class="btn" data-c="1">Hard</button><button class="btn p" data-c="2">Easy</button></div>
+<div class="bar" aria-hidden="true"><i id="pb"></i></div>
+<p class="note" id="pt" style="margin:8px 0 0">Rate the card to move through this 3-word demo deck.</p>
+</div>
+</section>
+
+<section class="sec" id="why"><div class="w reveal">
+<span class="lab">Why learners get stuck</span><h2>German is learnable. Knowing what to study next is the hard part.</h2>
+<div class="grid">
+<div class="card"><h3>Articles and cases</h3><p>der, die, das and nominative, accusative, dative feel arbitrary without patient explanation.</p></div>
+<div class="card"><h3>No clear next step</h3><p>Scattered videos and apps leave you guessing what to learn tomorrow.</p></div>
+<div class="card"><h3>Vocabulary fades</h3><p>Words you memorize once are forgotten unless they return at the right time.</p></div>
+<div class="card"><h3>Real-life German</h3><p>Textbook phrases rarely prepare you for offices, universities, or flats.</p></div>
+</div></div></section>
+
+<section class="sec" id="how"><div class="w reveal">
+<span class="lab">How it works</span><h2>Four steps, one clear journey.</h2>
+<div class="grid steps">
+<div class="card step"><h3>Tell us your goal</h3><p>Study, Ausbildung, work, or daily life, plus your level and time.</p></div>
+<div class="card step"><h3>Get your roadmap</h3><p>A plan based on your answers and the content actually available.</p></div>
+<div class="card step"><h3>Learn and practice</h3><p>Short lessons with Urdu and English explanations and exercises.</p></div>
+<div class="card step"><h3>Review and track</h3><p>Weak spots return as targeted revision, with a stated reason.</p></div>
+</div></div></section>
+
+<section class="sec" id="paths"><div class="w reveal">
+<span class="lab">Learning paths</span><h2>From foundations toward B2.</h2>
+<p class="lead">Levels are curriculum-guided and may vary by goal. Only the foundations and early A1 demo content is in development; later levels are planned, not available.</p>
+<div class="lv">
+<div class="card"><b>Basics</b><p><span class="tag g">Demo in progress</span></p></div>
+<div class="card"><b>A1</b><p><span class="tag g">Demo in progress</span></p></div>
+<div class="card"><b>A2</b><p><span class="tag">Planned</span></p></div>
+<div class="card"><b>B1</b><p><span class="tag">Planned</span></p></div>
+<div class="card"><b>B2</b><p><span class="tag">Planned</span></p></div>
+</div></div></section>
+
+<section class="sec" id="features"><div class="w reveal">
+<span class="lab">Features</span><h2>Built around how people actually learn.</h2>
+<div>
+<article class="frow"><div><span class="lab">01 · Roadmap</span><h3>A personalized learning roadmap</h3><p>Answer a few questions and get a plan you can review and adjust.</p><ul class="ck"><li>Based on your level, goal, target level, and daily time</li><li>Shaped by the content that actually exists</li><li>Timelines are estimates, never guarantees</li></ul></div><div class="fv"><span class="tag g" style="align-self:flex-start">Example plan</span><b>Goal: Daily communication</b><span class="note">Level A1 · 30 min/day · target A2</span></div></article>
+<article class="frow"><div><span class="lab">02 · Grammar</span><h3>German grammar, explained simply</h3><p>Short concepts with German examples and clear Urdu and English notes.</p><ul class="ck"><li>Articles, cases, verbs, and word order step by step</li><li>Urdu in proper right-to-left typography</li><li>Toggle translations on or off</li></ul></div><div class="fv"><span class="ex">Ich sehe <span class="hl">den</span> Tisch.</span><span class="ur">میں میز کو دیکھتا ہوں۔ (accusative: der → den)</span></div></article>
+<article class="frow"><div><span class="lab">03 · Vocabulary</span><h3>Vocabulary that stays with you</h3><p>Flashcards scheduled with a real spaced-repetition algorithm.</p><ul class="ck"><li>Article, plural, Urdu and English meanings, example sentence</li><li>You rate your confidence; the next review adapts</li><li>Audio appears only where audio files exist</li></ul></div><div class="fv"><span class="de">das Buch</span><span class="note">Plural: die Bücher · book · کتاب</span></div></article>
+<article class="frow"><div><span class="lab">04 · Practice</span><h3>Exercises and quizzes with real feedback</h3><p>You always learn why an answer was wrong.</p><ul class="ck"><li>Multiple choice, fill in the blank, word order, matching, and more</li><li>Mistake review and attempt history</li><li>Scores stored and validated</li></ul></div><div class="fv"><b>Ich ___ aus Pakistan.</b><span class="note">❌ bist → ✓ komme. “Kommen” takes “ich … komme”; “bist” belongs to “du”.</span></div></article>
+<article class="frow"><div><span class="lab">05 · Revision</span><h3>Explainable, adaptive revision</h3><p>Mistakes are tagged and counted. Recommendations are rule-based, not guesses.</p><ul class="ck"><li>Tracks articles, cases, conjugation, word order</li><li>Every suggestion shows its reason</li><li>No skill rating until there is enough evidence</li></ul></div><div class="fv"><span class="tag g" style="align-self:flex-start">Example reason</span><b>Recommended because you missed 4 accusative questions this week.</b></div></article>
+<article class="frow"><div><span class="lab">06 · Progress</span><h3>Progress you can read honestly</h3><p>Activity and proficiency are shown separately.</p><ul class="ck"><li>Lesson completion, weekly activity, assessment history</li><li>Streaks never presented as fluency</li><li>Empty states instead of invented numbers</li></ul></div><div class="fv"><span class="note">Your real data appears here after your first lesson.</span><div class="bar" aria-hidden="true"><i style="width:0"></i></div></div></article>
+<article class="frow"><div><span class="lab">07 · Germany scenarios</span><h3>Practical German for real situations</h3><p>Planned scenario lessons for university, work, and daily life.</p><ul class="ck"><li>Admissions, renting, shopping, doctor visits</li><li>Planned, not available yet</li></ul></div><div class="fv"><b>Planned scenarios</b><span class="note">University · Housing · Work · Health</span></div></article>
+<article class="frow"><div><span class="lab">08 · AI tutor</span><h3>An AI tutor, only when it’s real</h3><p>Planned for AI Pro once a secure provider is connected.</p><ul class="ck"><li>Grammar help and sentence correction</li><li>Usage quotas and visible limits</li><li>Not official exam scoring; no pronunciation scoring</li></ul></div><div class="fv"><span class="tag" style="align-self:flex-start">Not available yet</span><span class="note">Shown as disabled until genuinely connected.</span></div></article>
+</div></div></section>
+
+<section class="sec" id="pricing"><div class="w reveal">
+<span class="lab">Pricing</span><h2>Start free. Upgrade when it helps.</h2>
+<p class="lead">Prices are initial business hypotheses, not final. Billing is not live yet, and plan limits will be configurable.</p>
+<div class="plans">
+<div class="card plan"><h3>Free</h3><div class="big">PKR 0</div><p class="for">To try DeutschPath and begin your first words.</p><h4>Includes</h4><ul class="ck"><li>Introductory lessons</li><li>Limited daily practice</li><li>Selected vocabulary</li><li>Starter roadmap and basic progress</li></ul><h4>Not included</h4><ul class="ck"><li class="no">Personalized revision</li><li class="no">Weekly assessments</li><li class="no">AI tutor</li></ul><button class="btn" disabled title="Registration arrives in Phase 4">Available at launch</button></div>
+<div class="card plan pop"><span class="tag g" style="align-self:flex-start">Core plan</span><h3>Scholar</h3><div class="big">PKR 499<small>/month</small></div><p class="for">For steady, structured learning.</p><h4>Everything in Free, plus</h4><ul class="ck"><li>Expanded structured courses</li><li>Urdu and English explanations</li><li>Personalized, explainable revision</li><li>Weekly assessments</li><li>Learning analytics</li><li>Downloadable materials where licensed</li></ul><h4>Not included</h4><ul class="ck"><li class="no">AI tutor</li></ul><button class="btn p" disabled title="Billing is not connected yet">Coming with billing</button></div>
+<div class="card plan"><h3>AI Pro</h3><div class="big">PKR 999<small>/month</small></div><p class="for">For learners who want guided practice and feedback.</p><h4>Everything in Scholar, plus</h4><ul class="ck"><li>AI tutor with a monthly usage allowance</li><li>Writing corrections</li><li>Scenario-based conversation practice</li><li>Personalized study planning</li><li>Enhanced weakness analysis</li></ul><h4>Note</h4><ul class="ck"><li class="no">AI features unlock only once the tutor is connected</li></ul><button class="btn" disabled title="AI tutor is not connected yet">Coming later</button></div>
+</div>
+<div class="tw"><table><thead><tr><th>Feature</th><th>Free</th><th>Scholar</th><th>AI Pro</th></tr></thead><tbody>
+<tr><td>Introductory lessons</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Daily practice</td><td>Limited</td><td>Expanded</td><td>Expanded</td></tr>
+<tr><td>Vocabulary trainer</td><td>Selected</td><td>Full</td><td>Full</td></tr>
+<tr><td>Personalized revision</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Weekly assessments</td><td>–</td><td>✓</td><td>✓</td></tr>
+<tr><td>Learning analytics</td><td>Basic</td><td>✓</td><td>Enhanced</td></tr>
+<tr><td>AI tutor allowance</td><td>–</td><td>–</td><td>✓</td></tr>
+<tr><td>Writing corrections</td><td>–</td><td>–</td><td>✓</td></tr>
+</tbody></table></div>
+<div class="sub"><h3>How subscriptions will work</h3><ul class="ck"><li>Monthly plans; an annual option may follow</li><li>Upgrade, downgrade, or cancel from your Subscription page</li><li>Cancelling keeps access until the paid period ends</li><li>Failed payments get a grace period before access changes</li><li>Billing history and usage limits visible in your account</li><li>No guarantees of fluency, exams, admission, or visas</li></ul></div>
+</div></section>
+
+<section class="sec" id="faq"><div class="w reveal">
+<span class="lab">FAQ</span><h2>Questions, answered honestly.</h2>
+<details><summary>Is it suitable for complete beginners?</summary><p>Yes. The path starts from foundations with no prior German assumed.</p></details>
+<details><summary>Can I learn with Urdu explanations?</summary><p>Yes. Explanations are planned in Urdu, English, or both.</p></details>
+<details><summary>Does DeutschPath issue Goethe certificates?</summary><p>No. DeutschPath is not affiliated with Goethe-Institut and does not issue official certificates unless an authorized partnership exists.</p></details>
+<details><summary>Can it guarantee exam or visa success?</summary><p>No. We never promise fluency, admission, visa approval, or exam results.</p></details>
+<details><summary>Is there a free plan?</summary><p>A free tier is planned, with introductory content.</p></details>
+<details><summary>How does personalized revision work?</summary><p>Your mistakes are tagged (for example, accusative or word order) and counted. Recommendations are rule-based and show their reason.</p></details>
+</div></section>
+
+<section class="sec"><div class="w reveal" style="text-align:center">
+<h2>Start building your German, one lesson at a time.</h2>
+<p class="lead" style="margin:0 auto 22px">Accounts are not open yet. This page is milestone 1 of the build.</p>
+<button class="btn p" disabled title="Registration is built in Phase 4">Create your free account</button>
+</div></section>
+</main>
+<footer><div class="w">© 2026 DeutschPath. Demo build; content unreviewed. Not affiliated with Goethe-Institut. Contact and social links will be added once they exist.</div></footer>
+<script>
+(function(){
+var root=document.documentElement,hd=document.getElementById("hd");
+try{var t=localStorage.getItem("dp-theme");if(t)root.setAttribute("data-theme",t)}catch(e){}
+document.getElementById("th").onclick=function(){
+var dark=root.getAttribute("data-theme")==="dark";
+var n=dark?"light":"dark";root.setAttribute("data-theme",n);try{localStorage.setItem("dp-theme",n)}catch(e){}};
+addEventListener("scroll",function(){hd.classList.toggle("s",scrollY>8)},{passive:true});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+var info={Basics:"Alphabet, sounds, greetings. Demo lessons in progress.",A1:"Introductions, articles, present tense. Demo lessons in progress.",A2:"Planned. Not available yet.",B1:"Planned. Not available yet.",B2:"Planned. Not available yet."};
+var rb=document.querySelectorAll(".road button"),ri=document.getElementById("rinfo");
+function pick(b){rb.forEach(function(x){x.setAttribute("aria-pressed",x===b)});ri.textContent=b.textContent+": "+info[b.textContent]}
+rb.forEach(function(b){b.onclick=function(){pick(b)}});pick(rb[1]);
+var deck=[["der Tisch","table","میز"],["die Tür","door","دروازہ"],["das Buch","book","کتاب"]],i=0,done=0;
+var fc=document.getElementById("fc");
+fc.onclick=function(){fc.setAttribute("aria-pressed",fc.getAttribute("aria-pressed")!=="true")};
+document.querySelectorAll(".conf button").forEach(function(b){b.onclick=function(){
+var c=+b.dataset.c;done++;
+document.getElementById("pb").style.width=Math.min(100,done/deck.length*100)+"%";
+document.getElementById("pt").textContent=done>=deck.length?"Deck finished. In the real app, your ratings set each card’s next review date.":"Rated "+["Again","Hard","Easy"][c]+". Next card.";
+fc.setAttribute("aria-pressed","false");
+if(done>=deck.length){done=0;setTimeout(function(){document.getElementById("pb").style.width="0"},1800)}
+i=(i+1)%deck.length;setTimeout(function(){
+document.getElementById("de").textContent=deck[i][0];document.getElementById("ur").textContent=deck[i][2];
+fc.querySelector(".b b").textContent=deck[i][1]},200)}});
+})();
+</script>
+</body>
+</html>

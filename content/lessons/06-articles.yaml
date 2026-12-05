@@ -1,0 +1,72 @@
+slug: der-die-das-articles
+title: "Nouns and articles: der, die, das"
+level: A1
+module: Nouns and cases
+position: 6
+minutes: 14
+reviewed: false
+objectives:
+  - Understand that every German noun has a gender
+  - Use der, die, das and the plural article die
+  - Learn each noun together with its article
+intro:
+  en: Every German noun is masculine (der), feminine (die) or neuter (das). The gender is often not logical, so learn each noun with its article.
+  ur: ہر جرمن اسم مذکر (der)، مؤنث (die) یا غیر جانبدار (das) ہوتا ہے۔ جنس اکثر منطقی نہیں ہوتی، اس لیے ہر اسم کو اس کے article کے ساتھ یاد کریں۔
+sections:
+  - heading: Three genders and one plural
+    en: "der Tisch (masculine), die Tür (feminine), das Buch (neuter). In the plural all three become die: die Tische, die Türen, die Bücher. Nouns are always written with a capital letter. The indefinite article is ein for der and das nouns and eine for die nouns."
+    ur: "der Tisch (مذکر)، die Tür (مؤنث)، das Buch (غیر جانبدار)۔ جمع میں تینوں die بن جاتے ہیں: die Tische، die Türen، die Bücher۔ اسم ہمیشہ بڑے حرف سے لکھے جاتے ہیں۔ غیر معین article: der اور das کے ساتھ ein، die کے ساتھ eine۔"
+    examples:
+      - {de: "der Tisch – die Tische", en: "table – tables", ur: "میز – میزیں"}
+      - {de: "die Tür – die Türen", en: "door – doors", ur: "دروازہ – دروازے"}
+      - {de: "das Buch – die Bücher", en: "book – books", ur: "کتاب – کتابیں"}
+  - heading: Tendencies, not rules
+    en: "Some endings help: nouns ending in -ung are always feminine (die Anmeldung, die Prüfung), and many nouns ending in -e are feminine (die Straße, die Lampe). These are strong tendencies, so keep learning each noun with its article."
+    ur: "کچھ اختتام مدد دیتے ہیں: -ung پر ختم ہونے والے اسم ہمیشہ مؤنث ہوتے ہیں (die Anmeldung، die Prüfung) اور -e پر ختم ہونے والے بہت سے اسم بھی مؤنث ہوتے ہیں (die Straße، die Lampe)۔ پھر بھی ہر اسم کو article کے ساتھ سیکھتے رہیں۔"
+    examples:
+      - {de: "die Anmeldung", en: "registration", ur: "رجسٹریشن"}
+      - {de: "die Straße", en: "street", ur: "سڑک"}
+exercises:
+  - id: a1
+    type: multiple_choice
+    tag: articles
+    prompt: "___ Tisch (table)"
+    options: [der, die, das]
+    answer: der
+    explanation: {en: "Tisch is masculine: der Tisch."}
+  - id: a2
+    type: multiple_choice
+    tag: articles
+    prompt: "___ Tür (door)"
+    options: [der, die, das]
+    answer: die
+    explanation: {en: "Tür is feminine: die Tür."}
+  - id: a3
+    type: multiple_choice
+    tag: articles
+    prompt: "___ Buch (book)"
+    options: [der, die, das]
+    answer: das
+    explanation: {en: "Buch is neuter: das Buch."}
+  - id: a4
+    type: fill_blank
+    tag: articles
+    prompt: "___ Anmeldung ist online."
+    answers: [Die]
+    explanation: {en: "Nouns ending in -ung are feminine, so the article is die."}
+  - id: a5
+    type: matching
+    tag: articles
+    prompt: Match each noun to its article.
+    pairs: [[Tisch, der], [Frau, die], [Kind, das], [Brot, das]]
+    explanation: {en: "der Tisch, die Frau, das Kind, das Brot. There is no reliable shortcut, so learn them together."}
+  - id: a6
+    type: multiple_choice
+    tag: articles
+    prompt: "What is the plural of 'das Buch'?"
+    options: [die Buchs, die Bücher, die Büche]
+    answer: die Bücher
+    explanation: {en: "Buch has an irregular plural: die Bücher, with an umlaut and -er."}
+summary:
+  en: You know that nouns have a gender and you can use der, die, das and the plural die.
+  ur: آپ جانتے ہیں کہ اسم کی جنس ہوتی ہے اور آپ der، die، das اور جمع کے die کو استعمال کر سکتے ہیں۔

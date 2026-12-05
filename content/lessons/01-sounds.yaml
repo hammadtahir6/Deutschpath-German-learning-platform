@@ -1,0 +1,68 @@
+slug: german-sounds-and-alphabet
+title: German sounds and the alphabet
+level: basics
+module: First sounds and greetings
+position: 1
+minutes: 10
+reviewed: false
+objectives:
+  - Recognise ä, ö, ü and ß and know how to type them without a German keyboard
+  - Read the common letter groups sch, ch, ei, ie, z, v and w
+intro:
+  en: German spelling is much more regular than English. Learn a few letter groups and you can read almost any word aloud.
+  ur: جرمن ہجے انگریزی کے مقابلے میں بہت باقاعدہ ہیں۔ چند حروف کے گروپ سیکھ لیں تو آپ تقریباً ہر لفظ پڑھ سکتے ہیں۔
+sections:
+  - heading: Umlauts and ß
+    en: "ä sounds like the e in 'bed'. ö is like the vowel in 'bird' without the r. ü is the sound 'ee' said with rounded lips. ß is a double s (ss) and usually follows a long vowel. If your keyboard has no umlauts, write ae, oe, ue and ss."
+    ur: "ä تقریباً 'بیڈ' کے e جیسا ہے۔ ö میں ہونٹ گول کر کے 'ای' اور 'او' کے درمیان آواز نکالیں۔ ü میں ہونٹ گول رکھ کر 'ای' بولیں۔ ß دراصل دوہرا s (ss) ہے۔ اگر کی بورڈ پر یہ حروف نہ ہوں تو ae، oe، ue اور ss لکھ سکتے ہیں۔"
+    examples:
+      - {de: "Tür", en: "door", ur: "دروازہ"}
+      - {de: "Bücher", en: "books", ur: "کتابیں"}
+      - {de: "Straße", en: "street", ur: "سڑک"}
+  - heading: Common letter groups
+    en: "sch sounds like 'sh'. ch after a, o, u is a rough sound like Urdu خ (Buch); after e or i it is softer (ich). ei sounds like 'eye'. ie is a long 'ee'. z is 'ts'. w is pronounced like English v, and v is usually pronounced like f."
+    ur: "sch کی آواز 'ش' جیسی ہے۔ ch جب a، o، u کے بعد آئے تو خ جیسی کھردری آواز دیتا ہے (Buch)، اور e یا i کے بعد نرم ہوتا ہے (ich)۔ ei کی آواز 'آئی' جیسی ہے۔ ie لمبی 'ای' ہے۔ z کی آواز 'ts' ہے۔ w کی آواز v جیسی اور v عموماً f جیسی ہوتی ہے۔"
+    examples:
+      - {de: "Schule", en: "school", ur: "اسکول"}
+      - {de: "Buch", en: "book", ur: "کتاب"}
+      - {de: "nein", en: "no", ur: "نہیں"}
+      - {de: "Zug", en: "train", ur: "ٹرین"}
+      - {de: "Wasser", en: "water", ur: "پانی"}
+      - {de: "Vater", en: "father", ur: "والد"}
+exercises:
+  - id: s1
+    type: multiple_choice
+    tag: pronunciation
+    prompt: "How is 'sch' pronounced in 'Schule'?"
+    options: ["like 'sh'", "like 's' + 'k'", "like 'ch' in 'chair'"]
+    answer: "like 'sh'"
+    explanation: {en: "In German, sch is always the 'sh' sound, as in Schule (school) and schön."}
+  - id: s2
+    type: multiple_choice
+    tag: pronunciation
+    prompt: "What does ß in 'Straße' stand for?"
+    options: ["a double s (ss)", "the letter b", "a 'sh' sound"]
+    answer: "a double s (ss)"
+    explanation: {en: "ß is called Eszett and stands for ss. Without it you would type Strasse."}
+  - id: s3
+    type: multiple_choice
+    tag: pronunciation
+    prompt: "How is 'w' pronounced in 'Wasser'?"
+    options: ["like English v", "like English w", "like f"]
+    answer: "like English v"
+    explanation: {en: "German w sounds like English v, so Wasser starts like 'vasser'."}
+  - id: s4
+    type: matching
+    tag: pronunciation
+    prompt: Match each letter group to its sound.
+    pairs: [[sch, "sh"], [z, "ts"], [ei, "eye"], [ie, "long ee"]]
+    explanation: {en: "sch = sh, z = ts, ei = eye, ie = long ee. Careful: ei and ie look similar but sound different."}
+  - id: s5
+    type: fill_blank
+    tag: pronunciation
+    prompt: "No ü on your keyboard? Type 'ue'. So Tür becomes T___r."
+    answers: [ue]
+    explanation: {en: "ü can be written ue, ö as oe and ä as ae when you have no umlaut key."}
+summary:
+  en: You can now recognise umlauts, ß and the most common letter groups.
+  ur: اب آپ umlauts، ß اور عام حروف کے گروپ پہچان سکتے ہیں۔

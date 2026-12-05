@@ -1,0 +1,64 @@
+slug: present-tense-regular-verbs
+title: Present tense of regular verbs
+level: A1
+module: About me
+position: 5
+minutes: 14
+reviewed: false
+objectives:
+  - Conjugate regular verbs such as lernen, wohnen and kommen
+  - Place the verb in second position
+  - Notice the extra e in verbs like arbeiten
+intro:
+  en: Most German verbs follow one simple pattern. Remove -en from the infinitive to get the stem, then add an ending for each person.
+  ur: زیادہ تر جرمن افعال ایک ہی آسان اصول پر چلتے ہیں۔ مصدر سے -en ہٹا کر stem حاصل کریں اور ہر شخص کے لیے ختم ہونے والا حصہ لگائیں۔
+sections:
+  - heading: The endings
+    en: "ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en. Example with lernen: ich lerne, du lernst, er lernt, wir lernen, ihr lernt, sie lernen."
+    ur: "ich -e، du -st، er/sie/es -t، wir -en، ihr -t، sie/Sie -en۔ مثال lernen: ich lerne، du lernst، er lernt، wir lernen، ihr lernt، sie lernen۔"
+    examples:
+      - {de: "Ich lerne Deutsch.", en: "I learn German.", ur: "میں جرمن سیکھتا ہوں۔"}
+      - {de: "Du wohnst in Berlin.", en: "You live in Berlin.", ur: "تم برلن میں رہتے ہو۔"}
+      - {de: "Wir lernen heute.", en: "We are learning today.", ur: "ہم آج سیکھ رہے ہیں۔"}
+  - heading: Extra e and word order
+    en: "If the stem ends in -t or -d, add an e for du, er/sie/es and ihr: arbeiten becomes du arbeitest, er arbeitet. The verb stays in second position, so 'Heute lernen wir Deutsch' is also correct. A few verbs change their vowel, for example sprechen: du sprichst, er spricht. Learn those as you meet them."
+    ur: "اگر stem کے آخر میں -t یا -d ہو تو du، er/sie/es اور ihr کے ساتھ e بڑھا دیں: arbeiten سے du arbeitest، er arbeitet۔ فعل دوسرے مقام پر رہتا ہے، اس لیے 'Heute lernen wir Deutsch' بھی درست ہے۔ چند افعال کا حرفِ علت بدل جاتا ہے، جیسے sprechen: du sprichst، er spricht۔"
+    examples:
+      - {de: "Sara arbeitet in Köln.", en: "Sara works in Cologne.", ur: "سارہ کولون میں کام کرتی ہے۔"}
+      - {de: "Er spricht Urdu.", en: "He speaks Urdu.", ur: "وہ اردو بولتا ہے۔"}
+exercises:
+  - id: p1
+    type: fill_blank
+    tag: verb_conjugation
+    prompt: "Wir ___ Deutsch. (lernen)"
+    answers: [lernen]
+    explanation: {en: "With wir the verb keeps the infinitive form: wir lernen."}
+  - id: p2
+    type: fill_blank
+    tag: verb_conjugation
+    prompt: "Er ___ in Berlin. (wohnen)"
+    answers: [wohnt]
+    explanation: {en: "er/sie/es takes -t: er wohnt."}
+  - id: p3
+    type: multiple_choice
+    tag: verb_conjugation
+    prompt: "Du ___ Tee. (trinken)"
+    options: [trinke, trinkst, trinkt]
+    answer: trinkst
+    explanation: {en: "du takes -st: du trinkst. trinke is for ich and trinkt for er/sie/es."}
+  - id: p4
+    type: fill_blank
+    tag: verb_conjugation
+    prompt: "Sara ___ in Köln. (arbeiten)"
+    answers: [arbeitet]
+    explanation: {en: "Sara is like sie (she), so the ending is -t. The stem ends in -t, so an extra e is added: arbeitet."}
+  - id: p5
+    type: word_order
+    tag: word_order
+    prompt: Build a correct sentence.
+    words: [Wir, lernen, heute, Deutsch]
+    answers: ["Wir lernen heute Deutsch.", "Heute lernen wir Deutsch."]
+    explanation: {en: "Both orders are correct because the verb lernen stays in second position."}
+summary:
+  en: You can conjugate regular verbs and keep the verb in second position.
+  ur: آپ باقاعدہ افعال کی گردان کر سکتے ہیں اور فعل کو دوسرے مقام پر رکھ سکتے ہیں۔

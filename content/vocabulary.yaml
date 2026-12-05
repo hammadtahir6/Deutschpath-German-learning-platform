@@ -1,0 +1,673 @@
+# Demo vocabulary. UNREVIEWED: a qualified German teacher must approve before publishing as authoritative.
+- lemma: Tisch
+  article: der
+  plural: Tische
+  en: table
+  ur: میز
+  ex: Der Tisch ist groß.
+  cat: Home
+  level: A1
+- lemma: Stuhl
+  article: der
+  plural: Stühle
+  en: chair
+  ur: کرسی
+  ex: Der Stuhl ist neu.
+  cat: Home
+  level: A1
+- lemma: Tür
+  article: die
+  plural: Türen
+  en: door
+  ur: دروازہ
+  ex: Die Tür ist offen.
+  cat: Home
+  level: A1
+- lemma: Fenster
+  article: das
+  plural: Fenster
+  en: window
+  ur: کھڑکی
+  ex: Das Fenster ist klein.
+  cat: Home
+  level: A1
+- lemma: Bett
+  article: das
+  plural: Betten
+  en: bed
+  ur: بستر
+  ex: Das Bett ist weich.
+  cat: Home
+  level: A1
+- lemma: Lampe
+  article: die
+  plural: Lampen
+  en: lamp
+  ur: لیمپ
+  ex: Die Lampe ist an.
+  cat: Home
+  level: A1
+- lemma: Schlüssel
+  article: der
+  plural: Schlüssel
+  en: key
+  ur: چابی
+  ex: Wo ist der Schlüssel?
+  cat: Home
+  level: A1
+- lemma: Buch
+  article: das
+  plural: Bücher
+  en: book
+  ur: کتاب
+  ex: Das Buch ist neu.
+  cat: Home
+  level: A1
+- lemma: Pass
+  article: der
+  plural: Pässe
+  en: passport
+  ur: پاسپورٹ
+  ex: Mein Pass ist hier.
+  cat: Documents & travel
+  level: A1
+- lemma: Visum
+  article: das
+  plural: Visa
+  en: visa
+  ur: ویزا
+  ex: Ich brauche ein Visum.
+  cat: Documents & travel
+  level: A1
+- lemma: Prüfung
+  article: die
+  plural: Prüfungen
+  en: exam
+  ur: امتحان
+  ex: Die Prüfung ist morgen.
+  cat: Documents & travel
+  level: A1
+- lemma: Anmeldung
+  article: die
+  plural: Anmeldungen
+  en: registration
+  ur: رجسٹریشن
+  ex: Die Anmeldung ist online.
+  cat: Documents & travel
+  level: A1
+- lemma: Termin
+  article: der
+  plural: Termine
+  en: appointment
+  ur: ملاقات کا وقت
+  ex: Ich habe einen Termin.
+  cat: Documents & travel
+  level: A1
+- lemma: Adresse
+  article: die
+  plural: Adressen
+  en: address
+  ur: پتہ
+  ex: Wie ist Ihre Adresse?
+  cat: Documents & travel
+  level: A1
+- lemma: Bahnhof
+  article: der
+  plural: Bahnhöfe
+  en: train station
+  ur: ریلوے اسٹیشن
+  ex: Der Bahnhof ist weit.
+  cat: Documents & travel
+  level: A1
+- lemma: Zug
+  article: der
+  plural: Züge
+  en: train
+  ur: ٹرین
+  ex: Der Zug kommt gleich.
+  cat: Documents & travel
+  level: A1
+- lemma: Ticket
+  article: das
+  plural: Tickets
+  en: ticket
+  ur: ٹکٹ
+  ex: Ich kaufe ein Ticket.
+  cat: Documents & travel
+  level: A1
+- lemma: Flughafen
+  article: der
+  plural: Flughäfen
+  en: airport
+  ur: ہوائی اڈہ
+  ex: Der Flughafen ist groß.
+  cat: Documents & travel
+  level: A1
+- lemma: Wasser
+  article: das
+  plural: null
+  en: water
+  ur: پانی
+  ex: Ich trinke Wasser.
+  cat: Food
+  level: A1
+- lemma: Brot
+  article: das
+  plural: Brote
+  en: bread
+  ur: روٹی
+  ex: Das Brot ist frisch.
+  cat: Food
+  level: A1
+- lemma: Reis
+  article: der
+  plural: null
+  en: rice
+  ur: چاول
+  ex: Ich esse Reis.
+  cat: Food
+  level: A1
+- lemma: Fleisch
+  article: das
+  plural: null
+  en: meat
+  ur: گوشت
+  ex: Ich esse kein Fleisch.
+  cat: Food
+  level: A1
+- lemma: Apfel
+  article: der
+  plural: Äpfel
+  en: apple
+  ur: سیب
+  ex: Der Apfel ist rot.
+  cat: Food
+  level: A1
+- lemma: Milch
+  article: die
+  plural: null
+  en: milk
+  ur: دودھ
+  ex: Die Milch ist kalt.
+  cat: Food
+  level: A1
+- lemma: Tee
+  article: der
+  plural: Tees
+  en: tea
+  ur: چائے
+  ex: Ich trinke gern Tee.
+  cat: Food
+  level: A1
+- lemma: Essen
+  article: das
+  plural: null
+  en: food, meal
+  ur: کھانا
+  ex: Das Essen ist gut.
+  cat: Food
+  level: A1
+- lemma: Mann
+  article: der
+  plural: Männer
+  en: man
+  ur: آدمی
+  ex: Der Mann ist freundlich.
+  cat: People
+  level: A1
+- lemma: Frau
+  article: die
+  plural: Frauen
+  en: woman
+  ur: عورت
+  ex: Die Frau wohnt hier.
+  cat: People
+  level: A1
+- lemma: Kind
+  article: das
+  plural: Kinder
+  en: child
+  ur: بچہ
+  ex: Das Kind spielt.
+  cat: People
+  level: A1
+- lemma: Freund
+  article: der
+  plural: Freunde
+  en: friend (male)
+  ur: دوست
+  ex: Er ist mein Freund.
+  cat: People
+  level: A1
+- lemma: Familie
+  article: die
+  plural: Familien
+  en: family
+  ur: خاندان
+  ex: Meine Familie ist groß.
+  cat: People
+  level: A1
+- lemma: Bruder
+  article: der
+  plural: Brüder
+  en: brother
+  ur: بھائی
+  ex: Mein Bruder wohnt in Berlin.
+  cat: People
+  level: A1
+- lemma: Schwester
+  article: die
+  plural: Schwestern
+  en: sister
+  ur: بہن
+  ex: Meine Schwester lernt Deutsch.
+  cat: People
+  level: A1
+- lemma: Vater
+  article: der
+  plural: Väter
+  en: father
+  ur: والد
+  ex: Mein Vater arbeitet.
+  cat: People
+  level: A1
+- lemma: Mutter
+  article: die
+  plural: Mütter
+  en: mother
+  ur: والدہ
+  ex: Meine Mutter kocht.
+  cat: People
+  level: A1
+- lemma: Arbeit
+  article: die
+  plural: null
+  en: work
+  ur: کام
+  ex: Die Arbeit beginnt um acht.
+  cat: Work & study
+  level: A1
+- lemma: Lehrer
+  article: der
+  plural: Lehrer
+  en: teacher (male)
+  ur: استاد
+  ex: Der Lehrer erklärt es.
+  cat: Work & study
+  level: A1
+- lemma: Schule
+  article: die
+  plural: Schulen
+  en: school
+  ur: اسکول
+  ex: Die Schule ist nah.
+  cat: Work & study
+  level: A1
+- lemma: Universität
+  article: die
+  plural: Universitäten
+  en: university
+  ur: یونیورسٹی
+  ex: Ich studiere an der Universität.
+  cat: Work & study
+  level: A1
+- lemma: Beruf
+  article: der
+  plural: Berufe
+  en: profession
+  ur: پیشہ
+  ex: Was ist Ihr Beruf?
+  cat: Work & study
+  level: A1
+- lemma: Lebenslauf
+  article: der
+  plural: Lebensläufe
+  en: CV
+  ur: سی وی
+  ex: Hier ist mein Lebenslauf.
+  cat: Work & study
+  level: A1
+- lemma: Gehalt
+  article: das
+  plural: Gehälter
+  en: salary
+  ur: تنخواہ
+  ex: Das Gehalt ist gut.
+  cat: Work & study
+  level: A1
+- lemma: Tag
+  article: der
+  plural: Tage
+  en: day
+  ur: دن
+  ex: Der Tag ist lang.
+  cat: Places & time
+  level: A1
+- lemma: Woche
+  article: die
+  plural: Wochen
+  en: week
+  ur: ہفتہ
+  ex: Die Woche beginnt heute.
+  cat: Places & time
+  level: A1
+- lemma: Jahr
+  article: das
+  plural: Jahre
+  en: year
+  ur: سال
+  ex: Das Jahr ist kurz.
+  cat: Places & time
+  level: A1
+- lemma: Stadt
+  article: die
+  plural: Städte
+  en: city
+  ur: شہر
+  ex: Die Stadt ist schön.
+  cat: Places & time
+  level: A1
+- lemma: Land
+  article: das
+  plural: Länder
+  en: country
+  ur: ملک
+  ex: Mein Land ist Pakistan.
+  cat: Places & time
+  level: A1
+- lemma: Straße
+  article: die
+  plural: Straßen
+  en: street
+  ur: سڑک
+  ex: Die Straße ist ruhig.
+  cat: Places & time
+  level: A1
+- lemma: Geld
+  article: das
+  plural: null
+  en: money
+  ur: پیسہ
+  ex: Ich habe kein Geld.
+  cat: Places & time
+  level: A1
+- lemma: Hallo
+  article: null
+  plural: null
+  en: hello
+  ur: ہیلو
+  ex: Hallo, wie geht es dir?
+  cat: Greetings
+  level: basics
+- lemma: Guten Morgen
+  article: null
+  plural: null
+  en: good morning
+  ur: صبح بخیر
+  ex: Guten Morgen, Frau Khan!
+  cat: Greetings
+  level: basics
+- lemma: Guten Tag
+  article: null
+  plural: null
+  en: good day, hello
+  ur: اچھا دن (سلام)
+  ex: Guten Tag, Herr Ali.
+  cat: Greetings
+  level: basics
+- lemma: Danke
+  article: null
+  plural: null
+  en: thank you
+  ur: شکریہ
+  ex: Danke für die Hilfe.
+  cat: Greetings
+  level: basics
+- lemma: Bitte
+  article: null
+  plural: null
+  en: please; you're welcome
+  ur: براہ کرم؛ کوئی بات نہیں
+  ex: Ein Tee, bitte.
+  cat: Greetings
+  level: basics
+- lemma: Tschüss
+  article: null
+  plural: null
+  en: bye (informal)
+  ur: خدا حافظ (غیر رسمی)
+  ex: Tschüss, bis morgen!
+  cat: Greetings
+  level: basics
+- lemma: Auf Wiedersehen
+  article: null
+  plural: null
+  en: goodbye (formal)
+  ur: خدا حافظ (رسمی)
+  ex: Auf Wiedersehen, Frau Khan.
+  cat: Greetings
+  level: basics
+- lemma: Entschuldigung
+  article: null
+  plural: null
+  en: excuse me; sorry
+  ur: معذرت
+  ex: Entschuldigung, wo ist der Bahnhof?
+  cat: Greetings
+  level: basics
+- lemma: eins
+  article: null
+  plural: null
+  en: one
+  ur: ایک
+  ex: Das ist die Zahl eins.
+  cat: Numbers
+  level: basics
+- lemma: zwei
+  article: null
+  plural: null
+  en: two
+  ur: دو
+  ex: Das ist die Zahl zwei.
+  cat: Numbers
+  level: basics
+- lemma: drei
+  article: null
+  plural: null
+  en: three
+  ur: تین
+  ex: Das ist die Zahl drei.
+  cat: Numbers
+  level: basics
+- lemma: vier
+  article: null
+  plural: null
+  en: four
+  ur: چار
+  ex: Das ist die Zahl vier.
+  cat: Numbers
+  level: basics
+- lemma: fünf
+  article: null
+  plural: null
+  en: five
+  ur: پانچ
+  ex: Das ist die Zahl fünf.
+  cat: Numbers
+  level: basics
+- lemma: sechs
+  article: null
+  plural: null
+  en: six
+  ur: چھ
+  ex: Das ist die Zahl sechs.
+  cat: Numbers
+  level: basics
+- lemma: sieben
+  article: null
+  plural: null
+  en: seven
+  ur: سات
+  ex: Das ist die Zahl sieben.
+  cat: Numbers
+  level: basics
+- lemma: acht
+  article: null
+  plural: null
+  en: eight
+  ur: آٹھ
+  ex: Das ist die Zahl acht.
+  cat: Numbers
+  level: basics
+- lemma: neun
+  article: null
+  plural: null
+  en: nine
+  ur: نو
+  ex: Das ist die Zahl neun.
+  cat: Numbers
+  level: basics
+- lemma: zehn
+  article: null
+  plural: null
+  en: ten
+  ur: دس
+  ex: Das ist die Zahl zehn.
+  cat: Numbers
+  level: basics
+- lemma: heißen
+  article: null
+  plural: null
+  en: to be called
+  ur: نام ہونا
+  ex: Ich heiße Sara.
+  cat: Verbs
+  level: A1
+- lemma: kommen
+  article: null
+  plural: null
+  en: to come
+  ur: آنا
+  ex: Ich komme aus Pakistan.
+  cat: Verbs
+  level: A1
+- lemma: wohnen
+  article: null
+  plural: null
+  en: to live (reside)
+  ur: رہنا
+  ex: Wir wohnen in Lahore.
+  cat: Verbs
+  level: A1
+- lemma: lernen
+  article: null
+  plural: null
+  en: to learn
+  ur: سیکھنا
+  ex: Ich lerne Deutsch.
+  cat: Verbs
+  level: A1
+- lemma: arbeiten
+  article: null
+  plural: null
+  en: to work
+  ur: کام کرنا
+  ex: Er arbeitet in Köln.
+  cat: Verbs
+  level: A1
+- lemma: trinken
+  article: null
+  plural: null
+  en: to drink
+  ur: پینا
+  ex: Du trinkst Tee.
+  cat: Verbs
+  level: A1
+- lemma: essen
+  article: null
+  plural: null
+  en: to eat
+  ur: کھانا
+  ex: Wir essen Reis.
+  cat: Verbs
+  level: A1
+- lemma: sprechen
+  article: null
+  plural: null
+  en: to speak
+  ur: بولنا
+  ex: Sie spricht Urdu.
+  cat: Verbs
+  level: A1
+- lemma: sehen
+  article: null
+  plural: null
+  en: to see
+  ur: دیکھنا
+  ex: Ich sehe den Tisch.
+  cat: Verbs
+  level: A1
+- lemma: haben
+  article: null
+  plural: null
+  en: to have
+  ur: رکھنا؛ کسی کے پاس ہونا
+  ex: Ich habe einen Bruder.
+  cat: Verbs
+  level: A1
+- lemma: sein
+  article: null
+  plural: null
+  en: to be
+  ur: ہونا
+  ex: Ich bin müde.
+  cat: Verbs
+  level: A1
+- lemma: brauchen
+  article: null
+  plural: null
+  en: to need
+  ur: ضرورت ہونا
+  ex: Ich brauche einen Pass.
+  cat: Verbs
+  level: A1
+- lemma: kaufen
+  article: null
+  plural: null
+  en: to buy
+  ur: خریدنا
+  ex: Ich kaufe ein Ticket.
+  cat: Verbs
+  level: A1
+- lemma: groß
+  article: null
+  plural: null
+  en: big; tall
+  ur: بڑا؛ لمبا
+  ex: Der Tisch ist groß.
+  cat: Adjectives
+  level: A1
+- lemma: klein
+  article: null
+  plural: null
+  en: small
+  ur: چھوٹا
+  ex: Das Zimmer ist klein.
+  cat: Adjectives
+  level: A1
+- lemma: neu
+  article: null
+  plural: null
+  en: new
+  ur: نیا
+  ex: Das Buch ist neu.
+  cat: Adjectives
+  level: A1
+- lemma: gut
+  article: null
+  plural: null
+  en: good
+  ur: اچھا
+  ex: Das Essen ist gut.
+  cat: Adjectives
+  level: A1

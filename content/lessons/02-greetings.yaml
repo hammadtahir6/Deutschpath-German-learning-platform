@@ -1,0 +1,67 @@
+slug: greetings-and-polite-phrases
+title: Greetings and polite phrases
+level: basics
+module: First sounds and greetings
+position: 2
+minutes: 10
+reviewed: false
+objectives:
+  - Greet people at different times of day
+  - Choose between informal (du) and formal (Sie) language
+  - Use danke, bitte and Entschuldigung
+intro:
+  en: Greetings are the first German you will use. Germans change the greeting with the time of day and the situation.
+  ur: سلام دعا وہ پہلی جرمن ہے جو آپ استعمال کریں گے۔ جرمن لوگ وقت اور موقع کے مطابق سلام بدلتے ہیں۔
+sections:
+  - heading: Greeting through the day
+    en: "Use Guten Morgen in the morning, Guten Tag during the day and Guten Abend in the evening. Gute Nacht is only for saying good night before sleep. Hallo and Tschüss are informal. Auf Wiedersehen is the polite goodbye."
+    ur: "صبح کو Guten Morgen، دن میں Guten Tag اور شام کو Guten Abend کہیں۔ Gute Nacht صرف سونے سے پہلے کہا جاتا ہے۔ Hallo اور Tschüss غیر رسمی ہیں، جبکہ Auf Wiedersehen رسمی خدا حافظ ہے۔"
+    examples:
+      - {de: "Guten Morgen", en: "good morning", ur: "صبح بخیر"}
+      - {de: "Guten Abend", en: "good evening", ur: "شام بخیر"}
+      - {de: "Auf Wiedersehen", en: "goodbye (formal)", ur: "خدا حافظ (رسمی)"}
+  - heading: Polite words and du versus Sie
+    en: "Danke means thank you, bitte means please or you're welcome, and Entschuldigung means excuse me or sorry. Use du with friends, family and children; use Sie (always with a capital S) with strangers, teachers and officials."
+    ur: "Danke کا مطلب شکریہ، bitte کا مطلب براہ کرم یا کوئی بات نہیں، اور Entschuldigung کا مطلب معذرت ہے۔ دوستوں اور گھر والوں کے ساتھ du اور اجنبیوں، اساتذہ اور افسران کے ساتھ Sie (بڑے S کے ساتھ) استعمال کریں۔"
+    examples:
+      - {de: "Wie geht es dir?", en: "How are you? (informal)", ur: "آپ کیسے ہو؟ (غیر رسمی)"}
+      - {de: "Wie geht es Ihnen?", en: "How are you? (formal)", ur: "آپ کیسے ہیں؟ (رسمی)"}
+      - {de: "Mir geht es gut, danke.", en: "I am fine, thank you.", ur: "میں ٹھیک ہوں، شکریہ۔"}
+exercises:
+  - id: g1
+    type: multiple_choice
+    tag: vocabulary
+    prompt: "You meet your teacher at 8 a.m. What do you say?"
+    options: [Guten Morgen, Gute Nacht, Tschüss]
+    answer: Guten Morgen
+    explanation: {en: "Guten Morgen is the morning greeting. Gute Nacht is only for going to bed, and Tschüss is a goodbye."}
+  - id: g2
+    type: multiple_choice
+    tag: formality
+    prompt: "Which goodbye is the formal one?"
+    options: [Tschüss, Auf Wiedersehen, Hallo]
+    answer: Auf Wiedersehen
+    explanation: {en: "Auf Wiedersehen is polite and formal. Tschüss is informal, and Hallo is a greeting, not a goodbye."}
+  - id: g3
+    type: fill_blank
+    tag: vocabulary
+    prompt: "Say good evening: Guten ___!"
+    answers: [Abend]
+    explanation: {en: "Guten Abend is used from about late afternoon onwards. Note that all German nouns start with a capital letter."}
+  - id: g4
+    type: word_order
+    tag: word_order
+    prompt: Put the words in order to ask a friend how they are.
+    words: [Wie, geht, es, dir]
+    answers: ["Wie geht es dir?"]
+    explanation: {en: "The question word Wie comes first, then the verb geht, then es and dir."}
+  - id: g5
+    type: multiple_choice
+    tag: formality
+    prompt: "You ask your new manager 'Wie geht es Ihnen?'. Why Ihnen?"
+    options: ["It is the formal form for Sie", "It is plural for friends", "It means 'you are'"]
+    answer: "It is the formal form for Sie"
+    explanation: {en: "Ihnen belongs to the formal Sie. With a friend you would say Wie geht es dir?"}
+summary:
+  en: You can greet people, say goodbye, be polite and choose between du and Sie.
+  ur: آپ سلام کر سکتے ہیں، خدا حافظ کہہ سکتے ہیں، شائستگی دکھا سکتے ہیں اور du اور Sie میں فرق جانتے ہیں۔

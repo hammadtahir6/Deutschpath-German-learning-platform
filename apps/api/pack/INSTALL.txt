@@ -1,0 +1,10 @@
+API overlay. Copy into your repo root (overwrite):
+  apps\api\*   docs\deploy.md   .env.example
+Then:
+  1. Edit your .env: set DATABASE_URL=sqlite:///./dev.db  (it still points to Postgres/Docker)
+  2. cd apps\api
+  3. .venv\Scripts\activate
+  4. pip install -r requirements.txt
+  5. alembic upgrade head
+  6. pytest
+  7. uvicorn app.main:app --reload     then open http://localhost:8000/docs

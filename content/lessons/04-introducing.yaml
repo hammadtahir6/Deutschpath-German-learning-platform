@@ -1,0 +1,71 @@
+slug: introducing-yourself
+title: Introducing yourself
+level: A1
+module: About me
+position: 4
+minutes: 12
+reviewed: false
+objectives:
+  - Say your name, where you come from and where you live
+  - Ask and answer the questions Wie heißen Sie? and Woher kommen Sie?
+  - Use the verb sein in the present tense
+intro:
+  en: Introducing yourself is the first thing you do in any German conversation, at an office, a university or an appointment.
+  ur: اپنا تعارف کروانا ہر جرمن گفتگو کا پہلا قدم ہے، چاہے دفتر ہو، یونیورسٹی ہو یا اپائنٹمنٹ۔
+sections:
+  - heading: Name, origin and home
+    en: "Use ich heiße for your name, ich komme aus for your country or city, and ich wohne in for where you live. In a statement the verb is always the second element."
+    ur: "نام کے لیے ich heiße، ملک یا شہر کے لیے ich komme aus، اور رہائش کے لیے ich wohne in استعمال کریں۔ جملے میں فعل ہمیشہ دوسرے مقام پر آتا ہے۔"
+    examples:
+      - {de: "Ich heiße Ali.", en: "My name is Ali.", ur: "میرا نام علی ہے۔"}
+      - {de: "Ich komme aus Pakistan.", en: "I come from Pakistan.", ur: "میں پاکستان سے آیا ہوں۔"}
+      - {de: "Ich wohne in Islamabad.", en: "I live in Islamabad.", ur: "میں اسلام آباد میں رہتا ہوں۔"}
+  - heading: The questions
+    en: "Formal: Wie heißen Sie? Woher kommen Sie? Wo wohnen Sie? With friends use du: Wie heißt du? Woher kommst du? Wo wohnst du?"
+    ur: "رسمی: Wie heißen Sie? Woher kommen Sie? Wo wohnen Sie؟ دوستوں کے ساتھ du: Wie heißt du? Woher kommst du? Wo wohnst du؟"
+    examples:
+      - {de: "Wie heißen Sie?", en: "What is your name? (formal)", ur: "آپ کا نام کیا ہے؟"}
+      - {de: "Woher kommen Sie?", en: "Where do you come from?", ur: "آپ کہاں سے آئے ہیں؟"}
+  - heading: The verb sein (to be)
+    en: "ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind. sein is irregular, so learn it by heart."
+    ur: "ich bin، du bist، er/sie/es ist، wir sind، ihr seid، sie/Sie sind۔ sein بے قاعدہ فعل ہے، اسے یاد کر لیں۔"
+    examples:
+      - {de: "Ich bin 22 Jahre alt.", en: "I am 22 years old.", ur: "میری عمر 22 سال ہے۔"}
+      - {de: "Sie ist Lehrerin.", en: "She is a teacher.", ur: "وہ استاد ہے۔"}
+exercises:
+  - id: i1
+    type: fill_blank
+    tag: verb_conjugation
+    prompt: "Ich ___ aus Pakistan. (kommen)"
+    answers: [komme]
+    explanation: {en: "With ich the verb ends in -e: ich komme."}
+  - id: i2
+    type: multiple_choice
+    tag: vocabulary
+    prompt: "Wie heißen Sie? Which answer fits?"
+    options: [Ich heiße Sara., Ich wohne Sara., Ich komme Sara.]
+    answer: Ich heiße Sara.
+    explanation: {en: "The question asks for your name, so you answer with ich heiße."}
+  - id: i3
+    type: word_order
+    tag: word_order
+    prompt: Build the sentence.
+    words: [Ich, wohne, in, Lahore]
+    answers: ["Ich wohne in Lahore."]
+    explanation: {en: "Subject first, verb second, then the place: Ich wohne in Lahore."}
+  - id: i4
+    type: fill_blank
+    tag: verb_conjugation
+    prompt: "Ich ___ 22 Jahre alt. (sein)"
+    answers: [bin]
+    explanation: {en: "sein is irregular: ich bin. You cannot say 'ich sein'."}
+  - id: i5
+    type: multiple_choice
+    tag: vocabulary
+    prompt: "Wo wohnen Sie? Which answer fits?"
+    options: [Ich wohne in Lahore., Ich heiße Lahore., Ich bin aus wohne.]
+    answer: Ich wohne in Lahore.
+    explanation: {en: "Wo asks for a place, so you answer with ich wohne in plus the place."}
+summary:
+  en: You can introduce yourself and ask the same questions politely.
+  ur: آپ اپنا تعارف کروا سکتے ہیں اور شائستگی سے یہی سوالات پوچھ سکتے ہیں۔

@@ -1,0 +1,67 @@
+slug: accusative-introduction
+title: "Accusative: the direct object"
+level: A1
+module: Nouns and cases
+position: 7
+minutes: 14
+reviewed: false
+objectives:
+  - Recognise the subject (nominative) and the direct object (accusative)
+  - Change der to den and ein to einen for masculine nouns
+  - Know that die, das and plural articles do not change
+intro:
+  en: "When a noun receives the action of the verb, it is the direct object and takes the accusative case. Good news: only masculine nouns change."
+  ur: جب کوئی اسم فعل کا اثر وصول کرتا ہے تو وہ direct object ہوتا ہے اور accusative میں آتا ہے۔ اچھی بات یہ ہے کہ صرف مذکر اسم بدلتے ہیں۔
+sections:
+  - heading: What changes
+    en: "Masculine: der becomes den and ein becomes einen. Feminine, neuter and plural stay the same: die, das, die and eine, ein. Compare: Der Tisch ist groß (subject) and Ich sehe den Tisch (object)."
+    ur: "مذکر: der سے den اور ein سے einen بن جاتا ہے۔ مؤنث، غیر جانبدار اور جمع وہی رہتے ہیں: die، das، die اور eine، ein۔ موازنہ: Der Tisch ist groß (فاعل) اور Ich sehe den Tisch (مفعول)۔"
+    examples:
+      - {de: "Ich sehe den Tisch.", en: "I see the table.", ur: "میں میز دیکھتا ہوں۔"}
+      - {de: "Ich brauche einen Pass.", en: "I need a passport.", ur: "مجھے پاسپورٹ چاہیے۔"}
+      - {de: "Ich habe eine Schwester.", en: "I have a sister.", ur: "میری ایک بہن ہے۔"}
+      - {de: "Ich kaufe ein Ticket.", en: "I buy a ticket.", ur: "میں ٹکٹ خریدتا ہوں۔"}
+exercises:
+  - id: c1
+    type: fill_blank
+    tag: accusative
+    prompt: "Ich sehe ___ Tisch. (der Tisch)"
+    answers: [den]
+    explanation: {en: "Tisch is masculine and the direct object of sehe, so der becomes den."}
+  - id: c2
+    type: fill_blank
+    tag: accusative
+    prompt: "Ich habe ___ Bruder. (der Bruder)"
+    answers: [einen]
+    explanation: {en: "Bruder is masculine and the object of habe, so ein becomes einen."}
+  - id: c3
+    type: multiple_choice
+    tag: accusative
+    prompt: "Ich sehe ___ Frau. (die Frau)"
+    options: [den, die, dem]
+    answer: die
+    explanation: {en: "Feminine nouns do not change in the accusative: die Frau stays die Frau."}
+  - id: c4
+    type: multiple_choice
+    tag: accusative
+    prompt: "Ich brauche ___ Visum. (das Visum)"
+    options: [einen, eine, ein]
+    answer: ein
+    explanation: {en: "Neuter nouns do not change in the accusative, so ein stays ein."}
+  - id: c5
+    type: multiple_choice
+    tag: accusative
+    prompt: "Which sentence is correct?"
+    options: [Ich kaufe den Apfel., Ich kaufe der Apfel., Ich kaufe dem Apfel.]
+    answer: Ich kaufe den Apfel.
+    explanation: {en: "Apfel is masculine and the object of kaufe, so you need den."}
+  - id: c6
+    type: word_order
+    tag: word_order
+    prompt: Build the sentence.
+    words: [Ich, brauche, einen, Pass]
+    answers: ["Ich brauche einen Pass."]
+    explanation: {en: "Subject, verb in second position, then the object with einen."}
+summary:
+  en: You can mark masculine direct objects with den and einen.
+  ur: آپ مذکر direct object کو den اور einen سے ظاہر کر سکتے ہیں۔
