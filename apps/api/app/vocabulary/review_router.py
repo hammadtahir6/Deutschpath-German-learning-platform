@@ -33,12 +33,13 @@ def _stats(db: Session, user: User) -> dict:
 
 
 @router.get("/queue")
-def queue(limit: int = Query(20, ge=1, le=50), new: int = Query(10, ge=0, le=30),
+def queue(limit: int = Query(20, ge=1, le=50), new: int = Query(10, ge=0, le=30), category: str | None = None,
           user: User = Depends(current_user), db: Session = Depends(get_db)):
     now = _now()
     due_rows = db.execute(
         select(VocabWord).join(VocabReview, VocabReview.word_id == VocabWord.id)
-        .where(VocabReview.user_id == user.id, VocabReview.due_at <= now, VocabWord.status == "published")
+        .where(VocabReview.user_id == user.id, VocabReview.due_at <= now, VocabWord.status == "published",
+               *([VocabWord.category == category] if category else []))
         .order_by(VocabReview.due_at).limit(limit)
     ).scalars().all()
     items = [{**_out(w), "is_new": False} for w in due_rows]
@@ -47,7 +48,7 @@ def queue(limit: int = Query(20, ge=1, le=50), new: int = Query(10, ge=0, le=30)
     room = min(new, limit - len(items))
     if room > 0:
         seen = select(VocabReview.word_id).where(VocabReview.user_id == user.id)
-        fresh = db.scalars(select(VocabWord).where(VocabWord.status == "published", VocabWord.id.not_in(seen))
+        fresh = db.scalars(select(VocabWord).where(VocabWord.status == "published", VocabWord.id.not_in(seen), *([VocabWord.category == category] if category else []))
                            .order_by(*([case((VocabWord.category.in_(focus), 0), else_=1)] if focus else []), VocabWord.id)
                            .limit(room)).all()
         items += [{**_out(w), "is_new": True} for w in fresh]

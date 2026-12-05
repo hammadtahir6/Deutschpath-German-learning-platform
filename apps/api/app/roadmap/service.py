@@ -45,7 +45,8 @@ def estimate_days(minutes: list[int], daily: int) -> int:
     return days
 
 
-def build_roadmap(profile: dict, lessons: list[LessonInfo], completed: set[str], vocab: dict, today: date) -> dict:
+def build_roadmap(profile: dict, lessons: list[LessonInfo], completed: set[str], vocab: dict, today: date,
+                  revision: list[dict] | None = None) -> dict:
     current, target, goal = profile["current_level"], profile["target_level"], profile["goal"]
     daily = profile["daily_minutes"]
     start_rank, target_rank = CURRENT_RANK[current], TARGET_RANK[target]
@@ -113,6 +114,11 @@ def build_roadmap(profile: dict, lessons: list[LessonInfo], completed: set[str],
             break
     if remaining and remaining[0]["minutes"] > daily:
         notes.append("Your first lesson is longer than your daily time. Take it over more than one day.")
+    if cap >= 5 and revision:
+        top = revision[0]
+        today_plan.append({"kind": "revision", "title": f"Revise: {top['label']}", "minutes": min(cap, 5), "slug": None,
+                           "detail": top["reason"], "tag": top["tag"]})
+        cap -= min(cap, 5)
     if cap >= 5 and (vocab["due"] > 0 or vocab["new_available"] > 0):
         today_plan.append({"kind": "vocabulary", "title": "Vocabulary review", "minutes": min(cap, 10), "slug": None,
                            "detail": f"{vocab['due']} due, {vocab['new_available']} new words available"})

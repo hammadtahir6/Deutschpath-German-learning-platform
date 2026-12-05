@@ -1,14 +1,18 @@
+from datetime import datetime, timezone
 from typing import Any
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.auth import service as auth_service
+from app.auth.deps import same_origin
 from app.core.db import get_db
 from app.curriculum.checking import check, public_exercise
 from app.curriculum.content_models import LessonContent
 from app.curriculum.models import Course, Lesson, Level, Module
+from app.progress.models import ExerciseAttempt
 
 router = APIRouter(tags=["curriculum"])
 NOTICE = "Demo content, not yet reviewed by a qualified German teacher."
@@ -58,10 +62,18 @@ class CheckIn(BaseModel):
     response: Any
 
 
-@router.post("/lessons/{slug}/check")
-def check_answer(slug: str, body: CheckIn, db: Session = Depends(get_db)):
-    ex = next((e for e in _lesson(db, slug).exercises if e.id == body.exercise_id), None)
+@router.post("/lessons/{slug}/check", dependencies=[Depends(same_origin)])
+def check_answer(slug: str, body: CheckIn, request: Request, db: Session = Depends(get_db)):
+    row = db.scalar(select(Lesson).where(Lesson.slug == slug, Lesson.status == "published"))
+    if not row:
+        raise HTTPException(404, "Lesson not found.")
+    ex = next((e for e in LessonContent.model_validate_json(row.body_json).exercises if e.id == body.exercise_id), None)
     if not ex:
         raise HTTPException(404, "Exercise not found.")
     correct, answer = check(ex, body.response)
+    user = auth_service.user_for_token(db, request.cookies.get(auth_service.COOKIE))
+    if user:  # signed-in learners feed the revision engine; anonymous checks are not stored
+        db.add(ExerciseAttempt(user_id=user.id, lesson_id=row.id, exercise_id=ex.id, tag=ex.tag,
+                               correct=correct, created_at=datetime.now(timezone.utc)))
+        db.commit()
     return {"correct": correct, "correct_answer": answer, "explanation": ex.explanation.model_dump(), "tag": ex.tag}

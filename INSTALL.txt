@@ -1,18 +1,10 @@
-DeutschPath milestone: sign-up/login, lesson player, vocabulary trainer.
-Copy everything into your repo root, overwriting (apps\api, apps\web, content).
-
-API (Terminal 1):
+Weakness profile + revision milestone. Copy into your repo root, overwriting (apps\api, apps\web).
+globals.css and next.config.ts are not included, so your fixes stay.
+API (needs a migration for the new exercise_attempts table):
   cd apps\api
-  pip install -r requirements.txt
   alembic upgrade head
-  python -m app.curriculum.seed
   pytest
   uvicorn app.main:app --reload
-
-Web (Terminal 2):
-  cd apps\web
-  npm run dev
-  - next.config.ts is replaced with a version that forwards /api/* to the API (http://localhost:8000).
-    If you have next.config.mjs or next.config.js instead, delete it so only next.config.ts remains.
-
-Try it: http://localhost:3000/register -> Learn -> open a lesson -> Vocabulary.
+Web: cd apps\web && npm run dev
+Try: open a lesson, answer exercises wrongly on purpose (e.g. accusative), then open Revision in the sidebar.
+Note: only answers given while signed in are recorded. No answer text is stored, only right/wrong per exercise.

@@ -10,6 +10,7 @@ from app.curriculum.content_models import LessonContent
 from app.curriculum.models import Lesson, Level, Module
 from app.profiles.models import Profile
 from app.progress.models import LessonProgress
+from app.revision.router import revision_for
 from app.roadmap.service import LessonInfo, build_roadmap
 from app.users.models import User
 from app.vocabulary.review_router import _stats
@@ -34,4 +35,5 @@ def roadmap(user: User = Depends(current_user), db: Session = Depends(get_db)):
     ))
     profile = {"current_level": p.current_level, "target_level": p.target_level, "goal": p.goal,
                "daily_minutes": p.daily_minutes, "explanation_language": p.explanation_language, "target_date": p.target_date}
-    return build_roadmap(profile, lessons, done, _stats(db, user), date.today())
+    rev = revision_for(db, user)["recommendations"]
+    return build_roadmap(profile, lessons, done, _stats(db, user), date.today(), rev)
