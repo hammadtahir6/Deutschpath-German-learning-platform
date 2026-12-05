@@ -1,15 +1,18 @@
-Curriculum overlay. Copy into your repo root, overwriting (merges with existing folders):
-  apps\api\*     content\*
-Then:
+DeutschPath milestone: sign-up/login, lesson player, vocabulary trainer.
+Copy everything into your repo root, overwriting (apps\api, apps\web, content).
+
+API (Terminal 1):
   cd apps\api
-  .venv\Scripts\activate
   pip install -r requirements.txt
   alembic upgrade head
-  python -m app.curriculum.seed        (safe to run again after editing content)
+  python -m app.curriculum.seed
   pytest
   uvicorn app.main:app --reload
-Try in the browser (http://localhost:8000/docs):
-  GET  /api/v1/courses
-  GET  /api/v1/lessons/der-die-das-articles
-  POST /api/v1/lessons/der-die-das-articles/check   {"exercise_id":"a1","response":"der"}
-  GET  /api/v1/vocabulary?category=Food
+
+Web (Terminal 2):
+  cd apps\web
+  npm run dev
+  - next.config.ts is replaced with a version that forwards /api/* to the API (http://localhost:8000).
+    If you have next.config.mjs or next.config.js instead, delete it so only next.config.ts remains.
+
+Try it: http://localhost:3000/register -> Learn -> open a lesson -> Vocabulary.

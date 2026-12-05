@@ -7,9 +7,11 @@ from app.core.config import settings
 from app.curriculum.router import router as curriculum_router
 from app.profiles.router import router as profile_router
 from app.progress.router import router as progress_router
+from app.roadmap.router import router as roadmap_router
+from app.vocabulary.review_router import router as vocab_review_router
 from app.vocabulary.router import router as vocab_router
 
-app = FastAPI(title="DeutschPath API", version="0.3.0")
+app = FastAPI(title="DeutschPath API", version="0.5.0")
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[o.strip() for o in settings.cors_origins.split(",")],
@@ -30,5 +32,7 @@ v1.include_router(auth_router)
 v1.include_router(profile_router)
 v1.include_router(curriculum_router)
 v1.include_router(vocab_router)
+v1.include_router(vocab_review_router)
 v1.include_router(progress_router)
+v1.include_router(roadmap_router)
 app.include_router(v1)
