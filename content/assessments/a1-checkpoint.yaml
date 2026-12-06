@@ -1,0 +1,23 @@
+slug: a1-checkpoint
+title: A1 checkpoint
+description: "Introductions, present tense, articles and the accusative from the A1 lessons."
+level: A1
+minutes: 20
+pass_percent: 70
+reviewed: false
+items:
+  - {lesson: introducing-yourself, exercise: i1}
+  - {lesson: introducing-yourself, exercise: i2}
+  - {lesson: introducing-yourself, exercise: i4}
+  - {lesson: present-tense-regular-verbs, exercise: p1}
+  - {lesson: present-tense-regular-verbs, exercise: p2}
+  - {lesson: present-tense-regular-verbs, exercise: p3}
+  - {lesson: present-tense-regular-verbs, exercise: p4}
+  - {lesson: der-die-das-articles, exercise: a1}
+  - {lesson: der-die-das-articles, exercise: a2}
+  - {lesson: der-die-das-articles, exercise: a4}
+  - {lesson: der-die-das-articles, exercise: a6}
+  - {lesson: accusative-introduction, exercise: c1}
+  - {lesson: accusative-introduction, exercise: c2}
+  - {lesson: accusative-introduction, exercise: c3}
+  - {lesson: accusative-introduction, exercise: c5}

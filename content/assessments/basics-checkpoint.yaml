@@ -1,0 +1,16 @@
+slug: basics-checkpoint
+title: Basics checkpoint
+description: "A short check of sounds, greetings and numbers from the Basics lessons."
+level: basics
+minutes: 10
+pass_percent: 70
+reviewed: false
+items:
+  - {lesson: german-sounds-and-alphabet, exercise: s1}
+  - {lesson: german-sounds-and-alphabet, exercise: s2}
+  - {lesson: german-sounds-and-alphabet, exercise: s3}
+  - {lesson: greetings-and-polite-phrases, exercise: g1}
+  - {lesson: greetings-and-polite-phrases, exercise: g2}
+  - {lesson: greetings-and-polite-phrases, exercise: g3}
+  - {lesson: numbers-one-to-ten, exercise: n1}
+  - {lesson: numbers-one-to-ten, exercise: n2}

@@ -1,10 +1,17 @@
-Weakness profile + revision milestone. Copy into your repo root, overwriting (apps\api, apps\web).
-globals.css and next.config.ts are not included, so your fixes stay.
-API (needs a migration for the new exercise_attempts table):
+Practice, Assessments, Progress, AI Tutor and Subscription milestone.
+Copy into your repo root, overwriting (apps\api, apps\web, content). Your globals.css and next.config.ts are not included.
+
+API (a migration adds new tables):
   cd apps\api
   alembic upgrade head
+  python -m app.seed          <- creates the three plans, their limits and the two assessments
   pytest
   uvicorn app.main:app --reload
+
+Settings (put in your .env, see .env.example):
+  PAYMENT_PROVIDER=dev   development-only plan switching, NO real payment. Leave empty to keep payments disabled.
+  AI_PROVIDER=mock       development-only fake replies, clearly labelled. For real AI set AI_PROVIDER=anthropic and AI_API_KEY=...
+  Both are refused/ignored in production (ENVIRONMENT=production).
+
 Web: cd apps\web && npm run dev
-Try: open a lesson, answer exercises wrongly on purpose (e.g. accusative), then open Revision in the sidebar.
-Note: only answers given while signed in are recorded. No answer text is stored, only right/wrong per exercise.
+Try: Subscription -> upgrade (dev billing) -> Assessments, Practice, Progress. AI Pro unlocks the AI tutor.

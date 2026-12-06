@@ -63,5 +63,7 @@ def seed_all(db: Session, content_dir: Path = CONTENT_DIR) -> dict:
 
 
 if __name__ == "__main__":
+    from app.seed import seed_everything  # also seeds plans and assessments
+
     with SessionLocal() as session:
-        print("Seeded:", seed_all(session))
+        print("Seeded:", seed_everything(session))

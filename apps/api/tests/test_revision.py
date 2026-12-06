@@ -54,7 +54,9 @@ def test_ranking_and_lesson_mapping_and_vocab_hint():
 
 # ---- API ----
 def _login(c):
+    from tests.helpers import grant
     c.post("/api/v1/auth/register", json={"email": "rev@example.com", "password": PW})
+    grant(c, "rev@example.com", "scholar")
 
 
 def _check(c, ex, resp):

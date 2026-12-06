@@ -5,6 +5,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.auth.deps import current_user
+from app.billing.entitlements import require_entitlement
 from app.core.db import get_db
 from app.curriculum.checking import public_exercise
 from app.curriculum.content_models import LessonContent
@@ -13,7 +14,8 @@ from app.progress.models import ExerciseAttempt
 from app.revision.service import Attempt, build_revision, tag_label
 from app.users.models import User
 
-router = APIRouter(prefix="/revision", tags=["revision"])
+router = APIRouter(prefix="/revision", tags=["revision"],
+                   dependencies=[Depends(require_entitlement("personalized_revision", "Personalized revision is included in the Scholar plan."))])
 QUIZ_SIZE = 5
 
 

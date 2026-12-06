@@ -9,16 +9,25 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:3000"
     environment: str = "development"
     session_days: int = 30
+    # AI tutor: stays disabled unless a provider is configured. "mock" is development-only.
     ai_provider: str = ""
+    ai_api_key: str = ""
+    ai_model: str = "claude-haiku-5-5"
+    ai_price_in_per_mtok: float | None = None   # USD per million input tokens (optional, for cost estimates)
+    ai_price_out_per_mtok: float | None = None
+    # Payments: "" = disabled, "dev" = development-only simulation (refused in production)
     payment_provider: str = ""
-
-    @property
-    def ai_enabled(self) -> bool:
-        return bool(self.ai_provider)
+    payment_webhook_secret: str = ""
 
     @property
     def secure_cookies(self) -> bool:
         return self.environment == "production"
+
+    @property
+    def ai_available(self) -> bool:
+        if self.ai_provider == "anthropic":
+            return bool(self.ai_api_key)
+        return self.ai_provider == "mock" and self.environment != "production"
 
 
 settings = Settings()
