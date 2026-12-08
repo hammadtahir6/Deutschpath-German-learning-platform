@@ -15,6 +15,15 @@ class Settings(BaseSettings):
     ai_model: str = "claude-haiku-5-5"
     ai_price_in_per_mtok: float | None = None   # USD per million input tokens (optional, for cost estimates)
     ai_price_out_per_mtok: float | None = None
+    # Email: "" = disabled, "smtp" = real delivery, "console" = development-only (prints emails to the API terminal)
+    email_provider: str = ""
+    smtp_host: str = ""
+    smtp_port: int = 587
+    smtp_user: str = ""
+    smtp_password: str = ""
+    smtp_from: str = ""
+    smtp_security: str = "starttls"   # starttls | ssl | none
+    app_base_url: str = "http://localhost:3000"   # used in email links
     # Payments: "" = disabled, "dev" = development-only simulation (refused in production)
     payment_provider: str = ""
     payment_webhook_secret: str = ""
@@ -22,6 +31,12 @@ class Settings(BaseSettings):
     @property
     def secure_cookies(self) -> bool:
         return self.environment == "production"
+
+    @property
+    def email_available(self) -> bool:
+        if self.email_provider == "smtp":
+            return bool(self.smtp_host and self.smtp_from)
+        return self.email_provider == "console" and self.environment != "production"
 
     @property
     def ai_available(self) -> bool:

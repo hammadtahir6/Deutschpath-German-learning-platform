@@ -19,5 +19,11 @@ def grant(client, email: str, plan_code: str, days: int = 30, status: str = "act
         db.commit()
 
 
-def register(client, email="u@example.com", pw="a-long-password-1"):
-    return client.post("/api/v1/auth/register", json={"email": email, "password": pw})
+def register(client, email="u@example.com", pw="a-long-password-1", verified=True):
+    r = client.post("/api/v1/auth/register", json={"email": email, "password": pw})
+    if verified and r.status_code == 201:
+        with client.session_factory() as db:
+            u = db.scalar(select(User).where(User.email == email.lower()))
+            u.email_verified = True
+            db.commit()
+    return r

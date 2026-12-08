@@ -25,10 +25,10 @@ def client():
 
     app.dependency_overrides[get_db] = override
     from app.core.config import settings
-    saved = (settings.ai_provider, settings.ai_api_key, settings.payment_provider, settings.payment_webhook_secret, settings.environment)
+    saved = (settings.ai_provider, settings.ai_api_key, settings.payment_provider, settings.payment_webhook_secret, settings.environment, settings.email_provider)
     auth_limiter.reset()
     with TestClient(app) as c:
         c.session_factory = Session
         yield c
-    (settings.ai_provider, settings.ai_api_key, settings.payment_provider, settings.payment_webhook_secret, settings.environment) = saved
+    (settings.ai_provider, settings.ai_api_key, settings.payment_provider, settings.payment_webhook_secret, settings.environment, settings.email_provider) = saved
     app.dependency_overrides.clear()

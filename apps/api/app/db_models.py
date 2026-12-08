@@ -6,5 +6,5 @@ from app.curriculum.models import Course, Lesson, Level, Module  # noqa: F401
 from app.practice.models import PracticeSession  # noqa: F401
 from app.profiles.models import Profile  # noqa: F401
 from app.progress.models import ExerciseAttempt, LessonProgress, VocabReview  # noqa: F401
-from app.users.models import AuthSession, User  # noqa: F401
+from app.users.models import AuthSession, EmailToken, User  # noqa: F401
 from app.vocabulary.models import VocabWord  # noqa: F401

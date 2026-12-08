@@ -62,6 +62,8 @@ class CheckoutIn(BaseModel):
 
 @router.post("/checkout", dependencies=[Depends(same_origin)])
 def checkout(body: CheckoutIn, user: User = Depends(current_user), db: Session = Depends(get_db)):
+    if not user.email_verified:
+        raise HTTPException(403, "Verify your email address before upgrading. Check your inbox, or resend the email from Settings.")
     plan = db.scalar(select(Plan).where(Plan.code == body.plan_code, Plan.active))
     if not plan or plan.code == "free":
         raise HTTPException(404, "Unknown plan.")

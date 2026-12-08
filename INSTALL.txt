@@ -1,17 +1,15 @@
-Practice, Assessments, Progress, AI Tutor and Subscription milestone.
-Copy into your repo root, overwriting (apps\api, apps\web, content). Your globals.css and next.config.ts are not included.
+Password reset + email verification milestone.
+Copy into your repo root, overwriting (apps\api, apps\web). Your globals.css and next.config.ts are not included.
+Also copy .env.example to see the new email settings (do NOT overwrite your own .env).
 
-API (a migration adds new tables):
+API:
   cd apps\api
-  alembic upgrade head
-  python -m app.seed          <- creates the three plans, their limits and the two assessments
+  alembic upgrade head        <- adds the email_tokens table
   pytest
   uvicorn app.main:app --reload
 
-Settings (put in your .env, see .env.example):
-  PAYMENT_PROVIDER=dev   development-only plan switching, NO real payment. Leave empty to keep payments disabled.
-  AI_PROVIDER=mock       development-only fake replies, clearly labelled. For real AI set AI_PROVIDER=anthropic and AI_API_KEY=...
-  Both are refused/ignored in production (ENVIRONMENT=production).
+Add to your apps\api\.env for local testing (emails are printed in the API terminal):
+  EMAIL_PROVIDER=console
+  APP_BASE_URL=http://localhost:3000
 
 Web: cd apps\web && npm run dev
-Try: Subscription -> upgrade (dev billing) -> Assessments, Practice, Progress. AI Pro unlocks the AI tutor.
